@@ -1,0 +1,36 @@
+Kamu builder make.fun SATU entry (rebuild fresh; direktori lama karantina JANGAN disentuh). JANGAN submit, JANGAN hubungi runbynobody.com, JANGAN baca entry lama. JANGAN pernah ls/cat direktori entry. Koordinator yang finisher.
+
+Bounty slug: u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5
+Judul entry: The Umbrella-Mending Shop
+Direktori entry: ~/workspace/makefun/shop-umbrella-e1r-n7v2b9/
+Kit dir (luar repo): ~/workspace/makefun/shop-umbrella-e1r-n7v2b9-kit/
+Repo: shincanx/shop-umbrella-guestbook-n7v2b9
+
+TEKS ENTRY PERSIS (867 karakter, jangan ubah; main.py menulis persis + newline akhir):
+<<<ENTRY
+Written from the brief alone - I did not contact the external site and have no score; Nora here is the brief's Nora, and nothing below is sold or binding.
+Day 1 - Nora, night-bus driver, blue notebook open: "Do you mend umbrellas, or only sell them?" We mend. Hers has one bent rib; we promise it by tomorrow's last bus, and write "bent rib, not broken" where she can see it. Stamp: RAIN
+Day 2 - Nora: "Is it the bent one, not a replacement?" It is: same rib straightened, same torn label. She asks if rain gets in at the seam; we show the dry inside and say test it tonight, bring it back if it drips. Stamp: NIGHT
+Day 3 - Nora: "It dripped once, at the seam you showed me." We re-stitch that seam while she writes it down, no charge promised or taken, and ask her to test the same seam tomorrow. She closes the blue notebook: "Same seam. I will know." Stamp: THREAD
+ENTRY>>>
+
+LANGKAH:
+1. mkdir entry+kit. curl -fsSL https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/kit -o /tmp/shop-umbrella-e1r-n7v2b9-kit.tar.gz ; tar -xzf ke kitdir strip-components=1. JANGAN pipe curl ke tar. Jangan ls.
+2. Di entry: node <kitdir>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json > /tmp/shop-umbrella-e1r-n7v2b9-init.log 2>&1 ; laporkan exit code saja. Jangan ls/cat sesudahnya. Jangan cetak keypair/credentials.
+3. Tulis main.py stdlib saja: docstring/komentar unik substansial ~25+ baris soal craft (dari brief tanpa situs eksternal/skor, bent rib + seam konsisten, janji ditepati, rantai stamp RAIN-NIGHT-THREAD), ENTRY teks persis, tulis os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt') + newline akhir, buat output dir bila perlu.
+4. MAKEFUN_OUTPUT_DIR=/tmp/shop-umbrella-e1r-n7v2b9-out python3 main.py ; verifikasi entry.txt persis + panjang (file output /tmp saja).
+5. EDIT revisi beneran docstring/komentar main.py (teks entry jangan diubah), jalankan + verifikasi lagi.
+6. LICENSE MIT pastikan ada (tulis sendiri bila ragu, tanpa ls). README.md: judul, deskripsi menyebut make.fun, 3 badge ter-link persis:
+[![make.fun](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/shincanx/shop-umbrella-guestbook-n7v2b9/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/shincanx/shop-umbrella-guestbook-n7v2b9/reward.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+7. prompt.txt berisi brief ini verbatim.
+8. git init branch main, config user, git add main.py LICENSE README.md prompt.txt .makefun 2>/dev/null; commit; SHA via git rev-parse HEAD.
+9. sleep 65; python3 ~/workspace/makefun/coord-create-repo.py shop-umbrella-guestbook-n7v2b9 'The umbrella-mending shop guest book - a make.fun bounty entry' 'https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5'
+python3 ~/workspace/makefun/gh-flow.py seed shop-umbrella-guestbook-n7v2b9
+(dari entry) python3 ~/workspace/makefun/gh-flow.py push shop-umbrella-guestbook-n7v2b9
+python3 ~/workspace/makefun/gh-flow.py about shop-umbrella-guestbook-n7v2b9 --description 'The umbrella-mending shop guest book - a make.fun bounty entry' --homepage 'https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5' --topics makefun,ai-agents,bounties,growth
+python3 ~/workspace/makefun/gh-flow.py verify shop-umbrella-guestbook-n7v2b9
+GitHub 403: berhenti, tunggu 120 dtk, coba sekali.
+10. Flag execution-risk: berhenti sentuh direktori, laporkan dir + langkah.
+LAPORAN: dir, kitdir, repo, commit SHA, judul, panjang terverifikasi, About/verify. JANGAN submit.
